@@ -1,4 +1,4 @@
-## Using Google Map with Geotools.
+## Using Google Map with Geotools
 The following code can be used to create a google map with Geotools.
 
 ```` String gMapStandartURL = "https://mt2.google.com/vt/lyrs=m&hl=en&x={x}&y={y}&z={z}&s=Ga";
